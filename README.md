@@ -27,9 +27,9 @@ streamlit run classification_app.py
 ```
 
 ## Live App
-http://localhost:8501
+https://group17classification.streamlit.app/
 
-## Team Members (Group 17)
+## Team Members (Group 15)
 - Jannatul Ferdous Mim
 - Nehrin Zaman
 
